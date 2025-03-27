@@ -1,3 +1,4 @@
+## make sure CXX/CUDA compilers are correct
 Make sure CXX/CUDA compilers are correct! (`/usr3/micromamba/envs/cuvs-25.04-20250228/bin/x86_64-conda-linux-gnu-c++` instead of `/usr3/micromamba/envs/cuvs-25.02-20250110/bin/x86_64-conda-linux-gnu-c++`)
 ```
 (cuvs-25.04-20250228) jiangyinzuo@kiwi:/usr3/jiangyinzuo_data/cuvs$ ./build.sh tests
