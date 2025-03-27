@@ -28,3 +28,12 @@ Building for the architecture of the GPU in the system...
 -- Found OpenMP: TRUE (found version "4.5")
 -- CPM: Adding package raft@25.02.00 (branch-25.02)
 ```
+
+## symbol lockup error
+
+```
+./gtests/NEIGHBORS_ANN_MY_ANNS_V1_GEMM_PRECOMPUTE_NORM_TEST
+./gtests/NEIGHBORS_ANN_MY_ANNS_V1_GEMM_PRECOMPUTE_NORM_TEST: symbol lookup error: /usr3/micromamba/envs/cuvs-25.04-20250228/lib/libcuvs.so: undefined symbol: _ZN4cuvs9neighbors10my_anns_v16searchERKN4raft9resourcesERKNS1_13search_paramsERKNS1_5indexIajEENSt12experimental6mdspanIKaNSD_7extentsIlJLm18446744073709551615ELm18446744073709551615EEEENSD_12layout_rightENS2_20host_device_accessorINSD_16default_accessorISF_EELNS2_11memory_typeE2EEEEENSE_IjSH_SI_NSJ_INSK_IjEELSM_2EEEEENSE_IfSH_SI_NSJ_INSK_IfEELSM_2EEEEERKNS0_9filtering11base_filterE
+```
+
+solution: run `ninja install`
